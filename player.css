@@ -1,0 +1,169 @@
+#adp-placeholder {}
+
+.adp-hidden-by-extension {
+  display: none !important;
+}
+
+.adp-collapsed-native {
+  display: block !important;
+  max-height: 0 !important;
+  min-height: 0 !important;
+  overflow: hidden !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+#adp-root,
+.adp-root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.adp-root {
+  margin: 16px 0;
+  padding: 16px;
+  border: 1px solid #c8ccd1;
+  border-radius: 8px;
+  background: #fff;
+  color: #111;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.adp-header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.adp-header h2 {
+  margin: 0 0 4px;
+  font-size: 20px;
+}
+
+.adp-header p {
+  margin: 0;
+  color: #444;
+}
+
+.adp-layout {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.adp-artwork-wrap {
+  flex: 0 0 220px;
+  max-width: 220px;
+}
+
+.adp-artwork {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  border: 1px solid #d8dde3;
+  background: #f6f7f8;
+}
+
+.adp-main {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.adp-collapse,
+.adp-prev,
+.adp-next,
+.adp-track-button {
+  cursor: pointer;
+}
+
+.adp-audio {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.adp-status-row,
+.adp-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.adp-status-row {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.adp-status {
+  font-weight: 600;
+}
+
+.adp-controls {
+  margin-bottom: 12px;
+}
+
+.adp-prev,
+.adp-next,
+.adp-collapse,
+.adp-track-button {
+  border: 1px solid #c8ccd1;
+  border-radius: 6px;
+  background: #f6f7f8;
+  padding: 8px 10px;
+}
+
+.adp-playlist {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-height: 360px;
+  overflow: auto;
+  border-top: 1px solid #e4e6eb;
+}
+
+.adp-track {
+  border-bottom: 1px solid #e4e6eb;
+}
+
+.adp-track-button {
+  width: 100%;
+  text-align: left;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  padding: 10px 0;
+}
+
+.adp-track.is-active .adp-track-button {
+  font-weight: 700;
+}
+
+.adp-track-index {
+  display: inline-block;
+  width: 2.5em;
+  color: #666;
+}
+
+.adp-autoplay {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+@media (max-width: 800px) {
+  .adp-layout {
+    flex-direction: column;
+  }
+
+  .adp-artwork-wrap {
+    flex-basis: auto;
+    max-width: 100%;
+    width: min(320px, 100%);
+  }
+}

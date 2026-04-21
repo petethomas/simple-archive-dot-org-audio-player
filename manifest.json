@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "Archive Direct Player",
+  "version": "0.1.2",
+  "description": "Replaces the Archive.org audio player with a simple direct MP3 playlist player.",
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "archive-direct-player@example.com",
+      "strict_min_version": "109.0"
+    }
+  },
+  "host_permissions": [
+    "*://archive.org/*",
+    "*://*.archive.org/*"
+  ],
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://archive.org/details/*",
+        "*://*.archive.org/details/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "player.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
